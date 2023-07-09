@@ -1,4 +1,4 @@
-## ComfyUI Flags
+## ComfyUI CLI arguments
 
 The ComfyUI extension starts ComfyUI automatically and forwards command line arguments.  
   
