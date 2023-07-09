@@ -5,7 +5,7 @@ For each ComfyUI argument, use the following mapping in the Webui:
 |----------------------|-------------------------------|
 | `--[arg]`            | `--comfyui-[arg]`             |
 
-Here are some examples of command line argument mappings:
+Here are some examples of CLI argument mappings:
 
 | Original Argument    | Webui Argument                |
 |----------------------|-------------------------------|
