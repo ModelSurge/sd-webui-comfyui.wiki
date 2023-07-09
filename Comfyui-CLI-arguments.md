@@ -1,13 +1,13 @@
 The ComfyUI extension starts ComfyUI automatically and forwards command line arguments.  
   
 For each ComfyUI argument, use the following mapping in the Webui:
-| Original Flag        | Webui Flag                    |
+| Original Argument    | Webui Argument                |
 |----------------------|-------------------------------|
-| `--[flag]`           | `--comfyui-[flag]`            |
+| `--[arg]`            | `--comfyui-[arg]`             |
 
 Here are some examples of command line argument mappings:
 
-| Original Flag        | Webui Flag                    |
+| Original Argument    | Webui Argument                |
 |----------------------|-------------------------------|
 | `--port`             | `--comfyui-port`              |
 | `--listen`           | `--comfyui-listen`            |
