@@ -7,7 +7,7 @@ For each ComfyUI argument, use the following mapping in the Webui:
 |----------------------|-------------------------------|
 | `--[flag]`           | `--comfyui-[flag]`            |
 
-Here are some examples of flag mappings:
+Here are some examples of command line argument mappings:
 
 | Original Flag        | Webui Flag                    |
 |----------------------|-------------------------------|
@@ -16,4 +16,4 @@ Here are some examples of flag mappings:
 | `--disable-xformers` | `--comfyui-disable-xformers`  |
 | ...                  | ...                           |
 
-Use the appropriate ComfyUI flag when configuring the extension.
+Use the appropriate ComfyUI argument when configuring the extension.
