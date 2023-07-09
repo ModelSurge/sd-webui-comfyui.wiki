@@ -1,8 +1,8 @@
 ## ComfyUI Flags
 
-The ComfyUI extension starts ComfyUI automatically and forwards flags.  
+The ComfyUI extension starts ComfyUI automatically and forwards command line arguments.  
   
-For each ComfyUI argument in ComfyUI, us the following mapping in the Webui:
+For each ComfyUI argument in ComfyUI, use the following mapping in the Webui:
 | Original Flag        | Webui Flag                    |
 |----------------------|-------------------------------|
 | `--[flag]`           | `--comfyui-[flag]`            |
