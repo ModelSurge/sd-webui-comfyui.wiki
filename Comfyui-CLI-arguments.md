@@ -1,5 +1,3 @@
-## ComfyUI CLI arguments
-
 The ComfyUI extension starts ComfyUI automatically and forwards command line arguments.  
   
 For each ComfyUI argument, use the following mapping in the Webui:
