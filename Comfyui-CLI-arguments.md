@@ -16,4 +16,4 @@ Here are some examples of CLI argument mappings:
 
 Use the appropriate ComfyUI arguments when configuring the extension.  
   
-For reference, [here is a list of the ComfyUI arguments](https://github.com/comfyanonymous/ComfyUI/blob/master/comfy/cli_args.py).
+You can find the definition of the ComfyUI arguments [here](https://github.com/comfyanonymous/ComfyUI/blob/master/comfy/cli_args.py).
