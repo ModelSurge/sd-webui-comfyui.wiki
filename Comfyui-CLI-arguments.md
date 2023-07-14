@@ -1,4 +1,4 @@
-The ComfyUI extension starts ComfyUI automatically and forwards command line arguments.  
+sd-webui-comfyui starts ComfyUI automatically and forwards command line arguments.  
   
 For each ComfyUI argument, use the following mapping in the Webui:
 | Original Args        | Webui Args                    |
