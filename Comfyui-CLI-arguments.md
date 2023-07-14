@@ -14,4 +14,6 @@ Here are some examples of CLI argument mappings:
 | `--disable-xformers` | `--comfyui-disable-xformers`  |
 | ...                  | ...                           |
 
-Use the appropriate ComfyUI argument when configuring the extension.
+Use the appropriate ComfyUI arguments when configuring the extension.  
+  
+For reference, [here is a list of the ComfyUI arguments](https://github.com/comfyanonymous/ComfyUI/blob/master/comfy/cli_args.py).
