@@ -8,14 +8,14 @@ sd-webui-your-extension
 │  ├─ node1.py
 │  ├─ node2.py
 │  ...
-├─ comfyui_custom_scripts
-│  ├─ extensions
-│  │  ├─ node2.js
-│  │  ...
-│  ├─ additional_scriptA.js
-│  ├─ additional_scriptB.js
-│  ...
-├─ scripts
+└─ comfyui_custom_scripts
+   ├─ extensions
+   │  ├─ node2.js
+   │  ...
+   ├─ additional_scriptA.js
+   ├─ additional_scriptB.js
+   ...
+
 ...
 ```
 
