@@ -10,10 +10,10 @@ sd-webui-your-extension
 │  ...
 └─ comfyui_custom_scripts
    ├─ extensions
-   │  ├─ node2.js
+   │  ├─ extension1.js
    │  ...
-   ├─ additional_scriptA.js
-   ├─ additional_scriptB.js
+   ├─ script1.js
+   ├─ script2.js
    ...
 
 ```
