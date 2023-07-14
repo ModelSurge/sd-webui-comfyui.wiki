@@ -5,8 +5,16 @@ Here is the directory structure expected by the custom node scanner:
 ```
 sd-webui-your-extension
 ├─ comfyui_custom_nodes
+│  ├─ node1.py
+│  ├─ node2.py
+│  ...
 ├─ comfyui_custom_scripts
-│  └─ extensions
+│  ├─ extensions
+│  │  ├─ node2.js
+│  │  ...
+│  ├─ additional_scriptA.js
+│  ├─ additional_scriptB.js
+│  ...
 ├─ scripts
 ...
 ```
