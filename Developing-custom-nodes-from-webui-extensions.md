@@ -20,7 +20,7 @@ sd-webui-your-extension
 ```
 
 - `comfyui_custom_nodes/` contains python custom nodes. This is usually where the backend of the nodes is implemented. Here is an [example from the comfyui repo](https://github.com/comfyanonymous/ComfyUI/blob/master/custom_nodes/example_node.py.example).
-- `comfyui_custom_scripts/` contains any additional javascript code you want comfyui to statically serve
-- `comfyui_custom_scripts/extensions` contains js code for custom extensions. This is usually where you add your own custom ui elements. Here is an [example from the comfyui repo](https://github.com/comfyanonymous/ComfyUI/blob/master/web/extensions/logging.js.example)
+- `comfyui_custom_scripts/` contains any additional javascript code you want comfyui to statically serve. 
+- `comfyui_custom_scripts/extensions` contains javascript code for custom extensions. This is usually where you add your own custom ui elements. Here is an [example from the comfyui repo](https://github.com/comfyanonymous/ComfyUI/blob/master/web/extensions/logging.js.example)
 
 On the side of the web browser, if your extension directory is named "sd-webui-your-extension", then any file under `comfyui_custom_scripts/` will appear at the path http://localhost:8188/webui_scripts/sd-webui-your-extension/
