@@ -16,7 +16,6 @@ sd-webui-your-extension
    ├─ additional_scriptB.js
    ...
 
-...
 ```
 
 - `comfyui_custom_nodes/` contains python custom nodes. This is usually where the backend of the nodes is implemented. Here is an [example from the comfyui repo](https://github.com/comfyanonymous/ComfyUI/blob/master/custom_nodes/example_node.py.example).
