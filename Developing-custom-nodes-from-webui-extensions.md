@@ -1,0 +1,16 @@
+You can embed ComfyUI custom nodes into a webui extension. sd-webui-comfyui will scan the webui extensions directory and inject the nodes of enabled extensions into comfyui upon startup.
+
+Here is the directory structure expected by the custom node scanner:
+
+```
+sd-webui-your-extension
+├─ comfyui_custom_nodes
+├─ comfyui_custom_scripts
+|  └─ extensions
+├─ scripts
+...
+```
+
+- `comfyui_custom_nodes` contains python modules custom nodes. Here is an [example from the comfyui repo](https://github.com/comfyanonymous/ComfyUI/blob/master/custom_nodes/example_node.py.example)
+- `comfyui_custom_scripts` contains any additional javascript code you want comfyui to statically serve
+- `comfyui_custom_scripts/extensions` contains ui code for custom nodes. Here is an [example from the comfyui repo](https://github.com/comfyanonymous/ComfyUI/blob/master/web/extensions/logging.js.example)
