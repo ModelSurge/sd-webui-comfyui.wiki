@@ -6,7 +6,7 @@ Here is the directory structure expected by the custom node scanner:
 sd-webui-your-extension
 ├─ comfyui_custom_nodes
 ├─ comfyui_custom_scripts
-|  └─ extensions
+│  └─ extensions
 ├─ scripts
 ...
 ```
