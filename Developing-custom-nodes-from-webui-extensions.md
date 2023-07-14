@@ -1,4 +1,4 @@
-You can embed ComfyUI custom nodes into other webui extension. sd-webui-comfyui will scan the webui extensions directory and inject the nodes of enabled extensions into comfyui upon startup.
+You can implement ComfyUI custom nodes into other webui extension. sd-webui-comfyui will scan the webui extensions directory and inject the nodes of enabled extensions into comfyui upon startup.
 
 Here is the directory structure expected by the custom node scanner:
 
