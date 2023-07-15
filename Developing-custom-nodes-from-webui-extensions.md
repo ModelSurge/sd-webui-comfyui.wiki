@@ -3,7 +3,7 @@ You can implement ComfyUI custom nodes into other webui extensions. Upon startup
 Here is the directory structure expected by the custom node scanner:
 
 ```
-stable diffusion
+stable-diffusion-your-root
 └─ extensions
     └─ sd-webui-your-extension
         ├─ comfyui_custom_nodes
