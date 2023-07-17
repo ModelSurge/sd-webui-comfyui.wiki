@@ -13,4 +13,5 @@ This node allows you to save images to the designated folders set up under `Sett
 
 ![ezgif com-video-to-gif(3)](https://github.com/ModelSurge/sd-webui-comfyui/assets/34081873/69a69fe8-0a2d-4d76-bc7c-61e5da67043b)
 
-Please note that the behavior of this node aligns with the settings configured in the Webui. If you have specified general paths for images and grids instead of individual ones in the Webui settings, only the `[-grids]` or `[-images]` part of the dropdown selection is relevant.
+> Please note that the behavior of this node aligns with the settings configured in the Webui.  
+> If you have specified general paths for images and grids instead of individual ones in the Webui settings, only the `[-grids]` or `[-images]` part of the dropdown selection is relevant.
