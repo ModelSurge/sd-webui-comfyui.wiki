@@ -1,17 +1,16 @@
-This is an overview of the custom webui node bindings that this extension adds to your linked ComfyUI installation. 
+This is an overview of the custom Webui node bindings added by this extension to your linked ComfyUI installation.  
 
 # loaders
 ### Load Webui Checkpoint
-This node is just a reference to your currently loaded webui checkpoint.  
+This node serves as a reference to the currently loaded Webui checkpoint in ComfyUI.  
   
 ![ezgif com-video-to-gif(2)](https://github.com/ModelSurge/sd-webui-comfyui/assets/34081873/f594842d-b10c-49e7-bbc3-7c47c019565a)
 
 
 # images
 ### Webui Save Image
-This node is for saving images in either of the folders that are setup under `Settings > Path for saving` in the webui.  
+This node allows you to save images to the designated folders set up under `Settings > Paths for saving` in the Webui.
 
 ![ezgif com-video-to-gif(3)](https://github.com/ModelSurge/sd-webui-comfyui/assets/34081873/69a69fe8-0a2d-4d76-bc7c-61e5da67043b)
 
-Note that the behaviour of this node is consistent with the webui's settings.  
-If you have specified a general path instead of the individual ones for your images in the webui settings, only the `[-grids]` or `[-images]` part of the dropdown matter. 
+Please note that the behavior of this node aligns with the settings configured in the Webui. If you have specified a general path instead of individual ones for your images in the Webui settings, only the `[-grids]` or `[-images]` part of the dropdown selection is relevant.
