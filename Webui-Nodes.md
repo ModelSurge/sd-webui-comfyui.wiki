@@ -16,7 +16,7 @@ This node allows you to save images to the designated folders set up under `Sett
 > Please note that the behavior of this node aligns with the settings configured in the Webui.  
 > If you have specified general paths for images and grids instead of individual ones in the Webui settings, only the `-grids` or `-images` part of the dropdown selection is relevant.
 
-# Webui
+# Webui Pipeline
 ### Postprocess From Webui/Postprocess To Webui
 These nodes allow you to run ComfyUI workflows under either the txt2img or img2img tabs after each generation. 
   
