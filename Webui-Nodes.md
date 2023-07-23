@@ -30,6 +30,6 @@ The `Postprocess From Webui` node returns the image that the Webui generated. Th
   
 <img src="https://github.com/ModelSurge/sd-webui-comfyui/assets/34081873/7898a9ee-0337-4b14-a5f4-652eee896499" width="50%"></img>
 
-The `Postprocess From Webui` node acts as a reference to the same last generated image/batch. You can use as many as you want to help manage your workflow routing, for example.  
+The `Postprocess From Webui` node acts as a reference to the same last generated batch (controlled by the "batch size" slider in the generation parameters of the webui). You can use as many as you want to help manage your workflow routing, for example.  
 
 <img src="https://github.com/ModelSurge/sd-webui-comfyui/assets/34081873/703139b7-cef3-41c4-813a-a1988a93d6c6" width="50%"></img>
