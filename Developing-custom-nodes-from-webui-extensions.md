@@ -23,4 +23,4 @@ So, sd-webui-comfyui will scan for any of these 3 paths in your extension:
 - `comfyui_custom_scripts/` contains any additional javascript code you want comfyui to statically serve. 
 - `comfyui_custom_scripts/extensions/` contains javascript code for custom extensions. This is usually where you add your own custom ui elements. Here is an [example from the comfyui repo](https://github.com/comfyanonymous/ComfyUI/blob/master/web/extensions/logging.js.example)
 
-On the side of the web browser, if your extension directory is named "sd-webui-your-extension", then any file under `comfyui_custom_scripts/` will appear at the path http://localhost:8188/webui_scripts/sd-webui-your-extension/
+On the side of the web browser, if your extension directory is named "sd-webui-your-extension", then any file under `comfyui_custom_scripts/` will appear at the path http://localhost:8189/webui_scripts/sd-webui-your-extension/
