@@ -1,5 +1,5 @@
 ## Overview
-`Workflow types` are ComfyUI workflows that run at specific moments during the Webui pipeline.  
+`Workflow types` are ComfyUI clients that run at specific moments during the Webui pipeline.  
 You can usually tell when a `workflow type` will run based on its name. 
 
 ## Interface
