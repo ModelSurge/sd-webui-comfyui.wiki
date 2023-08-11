@@ -30,7 +30,7 @@ for workflow_type in additional_workflow_types:
     lib_comfyui.add_workflow_type(workflow_type)
 ```
 
-*Note that `add_workflow_type()` must be called **before** the gradio interface is created. Otherwise you will get an error.*
+*Note that [`add_workflow_type()`](https://github.com/ModelSurge/sd-webui-comfyui/blob/3aed91789ec3d86fd4c340d563c8218f550f3054/lib_comfyui/external_code/api.py#L66) must be called **before** the gradio interface is created. Otherwise you will get an error.*
 
 This will register new workflows in the gradio interface. Users will have access to a new interface, which they will be able to modify to their taste:
 
@@ -38,3 +38,36 @@ This will register new workflows in the gradio interface. Users will have access
 
 For more examples of workflow type registration code, have a look at the registration code for the sd-webui-comfyui extension:
 https://github.com/ModelSurge/sd-webui-comfyui/blob/main/lib_comfyui/default_workflow_types.py
+
+To launch the workflow at any time after the gradio user interface has been created (for example, during the generation process), you can use the `external_code.run_workflow()` function:
+
+```python
+# file extensions/sd-webui-example/scripts/my_extension_script.py:
+
+import importlib
+
+lib_comfyui = importlib.import_module("extensions.sd-webui-comfyui.lib_comfyui.external_code", "external_code")
+
+...  # other imports, our example workflow type registration code above, and possibly other code of your liking
+
+example_workflow = additional_workflow_types[0]  # our example custom WorkflowType object created above
+
+class ExampleScript(scripts.Script):
+    ...  # other script methods
+
+    def postprocess_batch(p: processing.StableDiffusionProcessing, *args, images, **kwargs):
+        # run the workflow and update the batch images with the result
+        images[:] = lib_comfyui.run_workflow(
+            workflow_type=example_workflow,
+            tab="txt2img" if isinstance(p, processing.StableDiffusionProcessingTxt2Img) else "img2img",
+            batch_input=images,
+        )
+```
+
+See the documentation for the [`external_code.run_workflow()`](https://github.com/ModelSurge/sd-webui-comfyui/blob/3aed91789ec3d86fd4c340d563c8218f550f3054/lib_comfyui/external_code/api.py#L168) function.
+
+For more examples, see the `postprocess_batch_list` implementation here:
+https://github.com/ModelSurge/sd-webui-comfyui/blob/main/scripts/comfyui.py
+
+And the other predefined workflow hijacks here:
+https://github.com/ModelSurge/sd-webui-comfyui/blob/main/lib_comfyui/webui/workflow_patcher.py
