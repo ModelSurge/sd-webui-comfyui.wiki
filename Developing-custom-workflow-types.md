@@ -17,7 +17,7 @@ additional_workflow_types = [
         # The default is both tabs:
         #tabs=("txt2img", "img2img"),
 
-        # The default workflow to load on startup. If user presses CTRL+D in comfyui, it will default to this workflow as well
+        # The default json-serialized workflow to load on startup. If user presses CTRL+D in comfyui, it will default to this workflow as well
         # You can also pass a `pathlib.Path` object, the constructor will read the contents of the file right away
         # The default is `"null"`, i.e. do not replace the existing default workflow in comfyui
         #default_workflow = "null",
