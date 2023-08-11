@@ -1,4 +1,4 @@
-It is possible to register new [workflow types](https://github.com/ModelSurge/sd-webui-comfyui/wiki/Workflow-Types) from another extension. To do this, you can import the `external_code` module from lib_comfyui
+It is possible to register new [workflow types](https://github.com/ModelSurge/sd-webui-comfyui/wiki/Workflow-Types) from another extension. To do this, you can import the `external_code` module from `lib_comfyui`:
 
 ```python
 # file extensions/sd-webui-example/scripts/my_extension_script.py:
