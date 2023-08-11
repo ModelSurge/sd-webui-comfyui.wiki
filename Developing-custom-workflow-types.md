@@ -39,7 +39,7 @@ This will register new workflows in the gradio interface. Users will have access
 For more examples of workflow type registration code, have a look at the registration code for the sd-webui-comfyui extension:
 https://github.com/ModelSurge/sd-webui-comfyui/blob/main/lib_comfyui/default_workflow_types.py
 
-To launch the workflow at any time after the gradio user interface has been created (for example, during the generation process), you can use the `external_code.run_workflow()` function:
+To launch the workflow at any time after the gradio user interface has been created (for example, during the generation process), you can use the [`external_code.run_workflow()`](https://github.com/ModelSurge/sd-webui-comfyui/blob/3aed91789ec3d86fd4c340d563c8218f550f3054/lib_comfyui/external_code/api.py#L168) function:
 
 ```python
 # file extensions/sd-webui-example/scripts/my_extension_script.py:
@@ -63,8 +63,6 @@ class ExampleScript(scripts.Script):
             batch_input=images,
         )
 ```
-
-See the documentation for the [`external_code.run_workflow()`](https://github.com/ModelSurge/sd-webui-comfyui/blob/3aed91789ec3d86fd4c340d563c8218f550f3054/lib_comfyui/external_code/api.py#L168) function.
 
 For more examples, see the `postprocess_batch_list` implementation here:  
 https://github.com/ModelSurge/sd-webui-comfyui/blob/main/scripts/comfyui.py
