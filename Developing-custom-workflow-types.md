@@ -66,8 +66,8 @@ class ExampleScript(scripts.Script):
 
 See the documentation for the [`external_code.run_workflow()`](https://github.com/ModelSurge/sd-webui-comfyui/blob/3aed91789ec3d86fd4c340d563c8218f550f3054/lib_comfyui/external_code/api.py#L168) function.
 
-For more examples, see the `postprocess_batch_list` implementation here:
+For more examples, see the `postprocess_batch_list` implementation here:  
 https://github.com/ModelSurge/sd-webui-comfyui/blob/main/scripts/comfyui.py
 
-And the other predefined workflow hijacks here:
+And the other predefined workflow hijacks here:  
 https://github.com/ModelSurge/sd-webui-comfyui/blob/main/lib_comfyui/webui/workflow_patcher.py
