@@ -57,11 +57,12 @@ class ExampleScript(scripts.Script):
 
     def postprocess_batch(p: processing.StableDiffusionProcessing, *args, images, **kwargs):
         # run the workflow and update the batch images with the result
+        # since workflows can have multiple output nodes, `run_workflow()` returns a list of batches: one per output node.
         images[:] = lib_comfyui.run_workflow(
             workflow_type=example_workflow,
             tab="txt2img" if isinstance(p, processing.StableDiffusionProcessingTxt2Img) else "img2img",
             batch_input=images,
-        )
+        )[0]
 ```
 
 For more examples, see the `postprocess_batch_list` implementation here:  
