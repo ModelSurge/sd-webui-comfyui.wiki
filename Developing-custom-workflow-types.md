@@ -12,6 +12,7 @@ additional_workflow_types = [
     lib_comfyui.WorkflowType(
         base_id="example_workflow",
         display_name="Example Workflow",
+        types="IMAGE",
 
         # Remove either "txt2img" or "img2img" if your workflow should only be added to a particular tab
         # The default is both tabs:
