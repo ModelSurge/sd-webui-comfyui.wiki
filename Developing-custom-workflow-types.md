@@ -31,7 +31,7 @@ for workflow_type in additional_workflow_types:
     lib_comfyui.add_workflow_type(workflow_type)
 ```
 
-*Note that [`add_workflow_type()`](https://github.com/ModelSurge/sd-webui-comfyui/blob/aaf9e96928ca53ed5540827b53a45aeefe3face5/lib_comfyui/external_code/api.py#L66) must be called **before** the gradio interface is created. Otherwise you will get an error.*
+*Note that [`add_workflow_type()`](https://github.com/ModelSurge/sd-webui-comfyui/blob/e5ef429a833dca4e487fa11a9910fdd94cc255e0/lib_comfyui/external_code/api.py#L93) must be called **before** the gradio interface is created. Otherwise you will get an error.*
 
 This will register new workflows in the gradio interface. Users will have access to a new interface, which they will be able to modify to their taste:
 
@@ -40,7 +40,7 @@ This will register new workflows in the gradio interface. Users will have access
 For more examples of workflow type registration code, have a look at the registration code for the sd-webui-comfyui extension:
 https://github.com/ModelSurge/sd-webui-comfyui/blob/main/lib_comfyui/default_workflow_types.py
 
-To launch the workflow at any time after the gradio user interface has been created (for example, during the generation process), you can use the [`external_code.run_workflow()`](https://github.com/ModelSurge/sd-webui-comfyui/blob/aaf9e96928ca53ed5540827b53a45aeefe3face5/lib_comfyui/external_code/api.py#L168) function:
+To launch the workflow at any time after the gradio user interface has been created (for example, during the generation process), you can use the [`external_code.run_workflow()`](https://github.com/ModelSurge/sd-webui-comfyui/blob/e5ef429a833dca4e487fa11a9910fdd94cc255e0/lib_comfyui/external_code/api.py#L203) function:
 
 ```python
 # file extensions/sd-webui-example/scripts/my_extension_script.py:
