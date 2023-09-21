@@ -70,4 +70,4 @@ For more examples, see the `postprocess_batch_list` implementation here:
 https://github.com/ModelSurge/sd-webui-comfyui/blob/main/scripts/comfyui.py
 
 And the other predefined workflow hijacks here:  
-https://github.com/ModelSurge/sd-webui-comfyui/blob/main/lib_comfyui/webui/workflow_patcher.py
+https://github.com/ModelSurge/sd-webui-comfyui/blob/main/lib_comfyui/webui/patches.py
