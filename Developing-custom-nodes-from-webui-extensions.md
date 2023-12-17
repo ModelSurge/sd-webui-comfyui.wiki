@@ -4,7 +4,7 @@ Here is the directory structure expected by the custom node scanner:
 ```
 extensions-root-directory
 ├─ sd-webui-your-extension
-│  ├─  comfyui_custom_nodes
+│  ├─ comfyui_custom_nodes
 │  │  ├─  node1.py
 │  │  ├─  node2.py
 │  │  ...
