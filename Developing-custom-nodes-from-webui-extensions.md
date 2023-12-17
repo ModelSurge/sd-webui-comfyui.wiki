@@ -9,14 +9,14 @@ extensions-root-directory
 │  │  ├─  node2.py
 │  │  ...
 │  │
-│  └─  comfyui_custom_scripts
-│      ├─ extensions
-│      │  ├─ extension1.js
-│      │  ...
-│      │
-│      ├─ script1.js
-│      ├─ script2.js
-│      ...
+│  └─ comfyui_custom_scripts
+│     ├─ extensions
+│     │  ├─ extension1.js
+│     │  ...
+│     │
+│     ├─ script1.js
+│     ├─ script2.js
+│     ...
 │
 ├─ sd-webui-another-extension
 │  ├─ ...
