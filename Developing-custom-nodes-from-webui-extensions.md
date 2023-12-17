@@ -2,19 +2,26 @@ You can implement ComfyUI custom nodes into other webui extensions. Upon startup
 
 Here is the directory structure expected by the custom node scanner:
 ```
-extensions-directory
-└─ sd-webui-your-extension
-    ├─ comfyui_custom_nodes
-    │  ├─ node1.py
-    │  ├─ node2.py
-    │  ...
-    └─ comfyui_custom_scripts
-        ├─ extensions
-        │  ├─ extension1.js
-        │  ...
-        ├─ script1.js
-        ├─ script2.js
-        ...
+extensions-root-directory
+├─ sd-webui-your-extension
+│   ├─ comfyui_custom_nodes
+│   │   ├─ node1.py
+│   │   ├─ node2.py
+│   │   ...
+│   │
+│   └─ comfyui_custom_scripts
+│       ├─ extensions
+│       │   ├─ extension1.js
+│       │   ...
+│       │
+│       ├─ script1.js
+│       ├─ script2.js
+│       ...
+│
+├─ sd-webui-another-extension
+│   ├─ ...
+│   ...
+...
 ```
 
 So, sd-webui-comfyui will scan for any of these 3 paths in your extension: 
