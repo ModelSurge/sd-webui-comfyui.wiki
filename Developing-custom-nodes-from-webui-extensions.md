@@ -1,6 +1,8 @@
 You can implement ComfyUI custom nodes into other webui extensions. Upon startup, sd-webui-comfyui will scan the webui extensions and inject the nodes of enabled extensions into comfyui.
 
-> Note that ComfyUI nodes implemented in Webui extensions can only be loaded into ComfyUI if the user launches ComfyUI with sd-webui-comfyui. Custom nodes should always be implemented directly into `ComfyUI-folder/custom_nodes` if possible. It can be useful to implement nodes in Webui extensions if they really need the Webui as a dependency. 
+> Note that ComfyUI nodes implemented in Webui extensions can only be loaded into ComfyUI if the user launches ComfyUI with sd-webui-comfyui.  
+Custom nodes should always be implemented directly into `ComfyUI-folder/custom_nodes` if possible.  
+It can be useful to implement nodes in Webui extensions if they really need the Webui as a dependency. 
 
 Here is the directory structure expected by the custom node scanner:
 ```
